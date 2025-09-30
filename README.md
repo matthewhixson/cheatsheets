@@ -9,7 +9,7 @@ Organised by category for easy lookup.
 
 ### 🖥 System
 - [Unix/Linux Directory Structure](system/unix-directories.md)
-- [Bash Commands](system/bash.md) _(coming soon)_
+- [Bash Commands](system/bash.md) 
 - [Vim Essentials](system/vim.md) _(coming soon)_
 
 ### 💻 Programming
